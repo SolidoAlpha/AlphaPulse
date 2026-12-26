@@ -7,6 +7,8 @@ import time
 import urllib.error
 import urllib.request
 
+__version__ = "1.0.0"
+
 
 def probe_http(url: str, timeout: float = 4.0) -> dict:
     start = time.perf_counter()
@@ -38,6 +40,7 @@ def probe_ollama(base_url: str, timeout: float = 4.0) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="AlphaPulse - Local AI & Service Watchdog")
+    parser.add_argument("--version", action="version", version=f"AlphaPulse {__version__}")
     parser.add_argument("--ollama", action="append", default=[], help="Ollama base URL")
     parser.add_argument("--check", action="append", default=[], help="HTTP URL to probe")
     parser.add_argument("--json", action="store_true", help="Output JSON")
