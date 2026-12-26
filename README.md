@@ -1,5 +1,7 @@
 # AlphaPulse
 
+[![CI](https://github.com/SolidoAlpha/AlphaPulse/actions/workflows/ci.yml/badge.svg)](https://github.com/SolidoAlpha/AlphaPulse/actions/workflows/ci.yml)
+
 Lightweight, zero-dependency Python CLI for monitoring **local Ollama AI endpoints** and **self-hosted HTTP services** with instant JSON or terminal output.
 
 ## Features
